@@ -1,0 +1,11 @@
+{
+  "reference": 75,
+  "scale": 10,
+  "linear": 0.20715402371743907,
+  "quadratic": 0.0013475070112714852,
+  "train_rows": 79920,
+  "evaluation_rows": 20080,
+  "country_months": 1200,
+  "mae_without_oil": 0.9891039145008481,
+  "mae_with_oil": 0.9546900202751202
+}

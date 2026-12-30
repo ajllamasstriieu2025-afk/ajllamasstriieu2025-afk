@@ -1,0 +1,46 @@
+{
+  "local": {
+    "east": {
+      "orders": 300,
+      "revenue_cents": 9126700,
+      "units": 3300
+    },
+    "north": {
+      "orders": 300,
+      "revenue_cents": 7485100,
+      "units": 2700
+    },
+    "south": {
+      "orders": 300,
+      "revenue_cents": 9920800,
+      "units": 3600
+    },
+    "west": {
+      "orders": 300,
+      "revenue_cents": 8345600,
+      "units": 3000
+    }
+  },
+  "azure": {
+    "east": {
+      "orders": 300,
+      "revenue_cents": 9126700,
+      "units": 3300
+    },
+    "north": {
+      "orders": 300,
+      "revenue_cents": 7485100,
+      "units": 2700
+    },
+    "south": {
+      "orders": 300,
+      "revenue_cents": 9920800,
+      "units": 3600
+    },
+    "west": {
+      "orders": 300,
+      "revenue_cents": 8345600,
+      "units": 3000
+    }
+  }
+}
